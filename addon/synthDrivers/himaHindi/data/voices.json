@@ -1,0 +1,29 @@
+{
+ "language": "hi",
+ "voices": [
+  {
+   "name": "Meera",
+   "gender": "female"
+  },
+  {
+   "name": "Sneha",
+   "gender": "female"
+  },
+  {
+   "name": "Nandini",
+   "gender": "female"
+  },
+  {
+   "name": "Siddharth",
+   "gender": "male"
+  },
+  {
+   "name": "Ishaan",
+   "gender": "male"
+  },
+  {
+   "name": "Nikhil",
+   "gender": "male"
+  }
+ ]
+}

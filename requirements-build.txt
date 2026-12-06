@@ -1,0 +1,6 @@
+# Python packages for build.py (run it with Python 3.13)
+numpy>=2.0
+onnx>=1.17
+onnxruntime==1.32.0
+safetensors>=0.4
+huggingface_hub>=0.25
